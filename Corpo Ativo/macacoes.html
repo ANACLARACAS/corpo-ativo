@@ -1,0 +1,1201 @@
+
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Macacões | Corpo Ativo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css">
+
+  <style>
+
+    /* CORES DA CORPO ATIVO */
+
+    :root {
+      --bordo: #722F37;
+      --laranja: #FD7F3C;
+      --bege: #F5EFE6;
+      --marrom: #493329;
+      --verde: #65754B;
+      --branco: #FFFFFF;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--marrom);
+      background-color: var(--branco);
+      padding-top: 60px;
+    }
+
+    /* MENU SUPERIOR */
+
+    .navbar {
+      background-color: var(--branco);
+      min-height: 60px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .navbar .nav-link {
+      color: var(--marrom) !important;
+      font-weight: 600;
+    }
+
+    .navbar .nav-link:hover {
+      color: var(--bordo) !important;
+    }
+
+    /* CAPA */
+
+    .capa {
+      background-color: #F9B477;
+      color: var(--marrom);
+      padding: 55px 15px;
+      text-align: center;
+    }
+
+    /* PRODUTOS */
+
+    .produto {
+      border: 1px solid #E9E0D8;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 100%;
+      background-color: var(--branco);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .foto {
+      width: 100%;
+      height: 340px;
+      object-fit: contain;
+      background-color: var(--bege);
+    }
+
+    .foto-area {
+      position: relative;
+    }
+
+    .sem-foto {
+      height: 340px;
+      display: grid;
+      place-items: center;
+      background-color: var(--bege);
+      color: var(--marrom);
+    }
+
+    .conteudo {
+      padding: 22px;
+    }
+
+    /* CARROSSEL DE FOTOGRAFIAS */
+
+    .carrossel-produto .foto,
+    .carrossel-produto .sem-foto {
+      height: 420px;
+    }
+
+    .carrossel-produto .carousel-control-prev,
+    .carrossel-produto .carousel-control-next {
+      width: 35px;
+      height: 35px;
+      background-color: var(--bordo);
+      border-radius: 50%;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: 0.9;
+    }
+
+    .carrossel-produto .carousel-control-prev {
+      left: 10px;
+    }
+
+    .carrossel-produto .carousel-control-next {
+      right: 10px;
+    }
+
+    .carrossel-produto button[hidden] {
+      display: none !important;
+    }
+
+    .carrossel-produto .carousel-control-prev-icon,
+    .carrossel-produto .carousel-control-next-icon {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* PREÇOS */
+
+    .preco {
+      color: var(--bordo);
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    /* CORES E TAMANHOS */
+
+    .opcao {
+      border: 1px solid #BBAEA5;
+      background-color: white;
+      color: var(--marrom);
+      border-radius: 6px;
+      padding: 7px 12px;
+      margin: 3px;
+      cursor: pointer;
+    }
+
+    .opcao[aria-pressed="true"] {
+      background-color: var(--bordo);
+      color: white;
+      border-color: var(--bordo);
+    }
+
+    .amostra {
+      display: inline-block;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      vertical-align: middle;
+      margin-right: 6px;
+      border: 1px solid rgba(0,0,0,0.15);
+    }
+
+    /* BOTÃO DE COMPRA */
+
+    .comprar {
+      background-color: var(--bordo);
+      color: white;
+      border: none;
+      border-radius: 7px;
+      padding: 12px;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    .comprar:hover {
+      background-color: var(--marrom);
+      color: white;
+    }
+
+    .comprar:disabled {
+      opacity: 0.55;
+    }
+
+    /* ETIQUETA DE PROMOÇÃO */
+
+    .etiqueta {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background-color: var(--bordo);
+      color: white;
+      padding: 6px 12px;
+      border-radius: 5px;
+      z-index: 2;
+    }
+
+    /* WHATSAPP FLUTUANTE */
+
+    .whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      width: 45px;
+      height: 45px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 26px;
+      text-decoration: none;
+      z-index: 1050;
+    }
+
+    .whatsapp:hover {
+      color: white;
+      background-color: #128C7E;
+    }
+
+    /* RODAPÉ */
+
+    footer {
+      background-color: var(--marrom);
+      color: white;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    /* AJUSTES PARA CELULAR */
+
+    @media (max-width: 576px) {
+
+      .foto,
+      .sem-foto {
+        height: 290px;
+      }
+
+      .carrossel-produto .foto,
+      .carrossel-produto .sem-foto {
+        height: 320px;
+      }
+
+      .capa {
+        padding: 35px 12px;
+      }
+
+    }
+
+
+/* ONDAS CORPO ATIVO */
+
+.transicao-onda {
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  line-height: 0;
+  margin-top: -1px;
+}
+
+.transicao-onda svg {
+  display: block;
+  width: 100%;
+  height: 80px;
+}
+
+@media (max-width: 576px) {
+  .transicao-onda svg {
+    height: 45px;
+  }
+}
+
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- MENU SUPERIOR -->
+
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+
+    <div class="container">
+
+      <button class="navbar-toggler mx-auto"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-controls="menu"
+        aria-expanded="false"
+        aria-label="Abrir menu">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="menu">
+
+        <ul class="navbar-nav mx-auto gap-lg-4 text-center">
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">
+              Início
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#categorias">
+              Coleções
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="sobre.html">
+              Sobre
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contatos.html">
+              Contato
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+
+  <!-- CAPA PRINCIPAL -->
+
+  <header class="capa">
+
+    <h1 class="display-5 fw-bold">
+      MACACÕES
+    </h1>
+
+    <p class="fs-5 mb-0">
+      Vista conforto. Vista confiança.
+    </p>
+
+     <img src="assets/img/ca.png"
+          alt="Corpo Ativo"
+          width="100"
+          height="60">
+
+  </header>
+
+
+<div class="transicao-onda">
+
+  <svg viewBox="0 0 1440 160"
+       preserveAspectRatio="none"
+       aria-hidden="true">
+
+    <path
+      fill="#F9B477"
+      d="M0 0 H1440 V40
+         C1040 -100 650 260 0 40 Z">
+    </path>
+
+    <path
+      fill="#FD7F3C"
+      d="M0 40
+         C650 260 1040 -100 1440 40
+         C1040 -50 650 300 0 40 Z">
+    </path>
+
+    <path
+      fill="#E3A0A2"
+      d="M0 15
+         C650 230 1040 -120 1440 40
+         C1040 -70 650 270 0 15 Z">
+    </path>
+
+  </svg>
+
+</div>
+
+
+
+  <!-- CATÁLOGO -->
+
+  <main class="container py-5">
+
+    <a href="index.html#categorias"
+       class="text-decoration-none"
+       style="color: var(--bordo)">
+
+      <i class="bi bi-arrow-left"></i>
+      Voltar às categorias
+
+    </a>
+
+    <h2 class="text-center fw-bold mt-4">
+      Escolha seu próximo look
+    </h2>
+
+    <p class="text-center mb-4">
+      Consulte modelos, cores e disponibilidade.
+    </p>
+
+    <div class="row g-4" id="catalogo"></div>
+
+
+    <!-- ATACADO -->
+
+    <div class="text-center mt-5 p-4 rounded"
+         style="background: var(--bege)">
+
+      <h3>
+        Quer revender Corpo Ativo?
+      </h3>
+
+      <p>
+        Conheça nossas condições de atacado.
+      </p>
+
+      <a id="atacado"
+         class="btn comprar w-auto"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        Consultar atacado
+
+      </a>
+
+    </div>
+
+  </main>
+
+
+  <!-- RODAPÉ -->
+
+  <footer class="text-center py-4">
+
+    <h3 class="fw-bold">
+      CORPO ATIVO
+    </h3>
+
+    <p>
+      Corpo ativo também descansa.
+    </p>
+
+    <a href="https://www.instagram.com/usecorpoativoo/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
+
+      <i class="bi bi-instagram fs-3"></i>
+
+    </a>
+
+    <p class="small mt-3 mb-0">
+      © 2026 Corpo Ativo
+    </p>
+
+  </footer>
+
+
+  <!-- WHATSAPP FLUTUANTE -->
+
+  <a id="whatsapp"
+     class="whatsapp"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale pelo WhatsApp">
+
+    <i class="bi bi-whatsapp"></i>
+
+  </a>
+
+
+  <!-- BOOTSTRAP -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- JAVASCRIPT DO CATÁLOGO -->
+
+  <script>
+
+    const numeroWhatsApp = "5517991573931";
+
+    const linkWhatsApp = mensagem =>
+      `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+
+    const moeda = valor =>
+      valor.toLocaleString("pt-BR", {
+        style: "currency",
+        currency: "BRL"
+      });
+
+
+    /* ===================================
+       CADASTRO DOS PRODUTOS
+       ALTERE PREÇOS, CORES E FOTOS AQUI
+       =================================== */
+
+    const produtos = [
+
+      /* PRODUTO 1 */
+
+      {
+
+        nome: "Macacão Trilobal",
+
+        tecido: "Trilobal",
+
+        preco: 249.00,
+
+        promocao: null,
+
+        tamanhos: [
+          "PP", "P", "M", "G", "GG", "XG"
+        ],
+
+        cores: [
+
+          {
+            nome: "Desejo",
+            hex: "#862044",
+            fotos: [
+              "desejo-frente.png",
+              "desejo-costas.png",
+              "desejo-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Coffee",
+            hex: "#654338",
+            fotos: [
+              "coffee-frente.png",
+              "coffee-costas.png",
+              "coffee-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Royal",
+            hex: "#2446BA",
+            fotos: [
+              "royal-frente.png",
+              "royal-costas.png",
+              "royal-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Marinho",
+            hex: "#17243F",
+            fotos: [
+              "marinho-frente.png",
+              "marinho-costas.png",
+              "marinho-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Dark",
+            hex: "#252525",
+            fotos: [
+              "dark-frente.png",
+              "dark-costas.png",
+              "dark-lateral.png"
+            ]
+          }
+
+        ]
+
+      },
+
+       {
+
+        nome: "Macacão Poliamida",
+
+        tecido: "Trilobal",
+
+        preco: 249.00,
+
+        promocao: null,
+
+        tamanhos: [
+          "PP", "P", "M", "G", "GG", "XG"
+        ],
+
+        cores: [
+
+          {
+            nome: "Desejo",
+            hex: "#862044",
+            fotos: [
+              "desejo-frente.png",
+              "desejo-costas.png",
+              "desejo-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Coffee",
+            hex: "#654338",
+            fotos: [
+              "coffee-frente.png",
+              "coffee-costas.png",
+              "coffee-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Royal",
+            hex: "#2446BA",
+            fotos: [
+              "royal-frente.png",
+              "royal-costas.png",
+              "royal-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Marinho",
+            hex: "#17243F",
+            fotos: [
+              "marinho-frente.png",
+              "marinho-costas.png",
+              "marinho-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Dark",
+            hex: "#252525",
+            fotos: [
+              "dark-frente.png",
+              "dark-costas.png",
+              "dark-lateral.png"
+            ]
+          }
+
+        ]
+
+      },
+
+       {
+
+        nome: "Macacão Dry Fit",
+
+        tecido: "Trilobal",
+
+        preco: 249.00,
+
+        promocao: null,
+
+        tamanhos: [
+          "PP", "P", "M", "G", "GG", "XG"
+        ],
+
+        cores: [
+
+          {
+            nome: "Desejo",
+            hex: "#862044",
+            fotos: [
+              "desejo-frente.png",
+              "desejo-costas.png",
+              "desejo-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Coffee",
+            hex: "#654338",
+            fotos: [
+              "coffee-frente.png",
+              "coffee-costas.png",
+              "coffee-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Royal",
+            hex: "#2446BA",
+            fotos: [
+              "royal-frente.png",
+              "royal-costas.png",
+              "royal-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Marinho",
+            hex: "#17243F",
+            fotos: [
+              "marinho-frente.png",
+              "marinho-costas.png",
+              "marinho-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Dark",
+            hex: "#252525",
+            fotos: [
+              "dark-frente.png",
+              "dark-costas.png",
+              "dark-lateral.png"
+            ]
+          }
+
+        ]
+
+      },
+
+       {
+
+        nome: "Macacão Tectel",
+
+        tecido: "Trilobal",
+
+        preco: 249.00,
+
+        promocao: null,
+
+        tamanhos: [
+          "PP", "P", "M", "G", "GG", "XG"
+        ],
+
+        cores: [
+
+          {
+            nome: "Desejo",
+            hex: "#862044",
+            fotos: [
+              "desejo-frente.png",
+              "desejo-costas.png",
+              "desejo-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Coffee",
+            hex: "#654338",
+            fotos: [
+              "coffee-frente.png",
+              "coffee-costas.png",
+              "coffee-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Royal",
+            hex: "#2446BA",
+            fotos: [
+              "royal-frente.png",
+              "royal-costas.png",
+              "royal-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Marinho",
+            hex: "#17243F",
+            fotos: [
+              "marinho-frente.png",
+              "marinho-costas.png",
+              "marinho-lateral.png"
+            ]
+          },
+
+          {
+            nome: "Dark",
+            hex: "#252525",
+            fotos: [
+              "dark-frente.png",
+              "dark-costas.png",
+              "dark-lateral.png"
+            ]
+          }
+
+        ]
+
+      },
+
+    ];
+
+
+    /* ===================================
+       MONTAGEM AUTOMÁTICA DO CATÁLOGO
+       =================================== */
+
+    const catalogo = document.getElementById("catalogo");
+
+    produtos.forEach(p => {
+
+      let cor = p.cores[0];
+      let tamanho = null;
+
+      const oferta =
+        p.preco !== null &&
+        p.promocao !== null &&
+        p.promocao > 0 &&
+        p.promocao < p.preco;
+
+      const col = document.createElement("div");
+
+      col.className =
+        "col-12 col-sm-10 col-lg-6 mx-auto";
+
+      col.innerHTML = `
+
+        <article class="produto">
+
+          <div class="foto-area">
+
+            <div class="carousel slide carrossel-produto"
+                 data-bs-interval="false">
+
+              <div class="carousel-inner"></div>
+
+              <button class="carousel-control-prev"
+                      type="button"
+                      aria-label="Foto anterior">
+
+                <span class="carousel-control-prev-icon"></span>
+
+              </button>
+
+              <button class="carousel-control-next"
+                      type="button"
+                      aria-label="Próxima foto">
+
+                <span class="carousel-control-next-icon"></span>
+
+              </button>
+
+            </div>
+
+            ${oferta
+              ? '<span class="etiqueta">Promoção</span>'
+              : ''}
+
+          </div>
+
+          <div class="conteudo">
+
+            <h3 class="h4 fw-bold">
+              ${p.nome}
+            </h3>
+
+            <p>
+              ${p.tecido
+                ? 'Tecido: ' + p.tecido
+                : 'Consulte detalhes do modelo.'}
+            </p>
+
+            <div class="preco mb-3">
+
+              ${p.preco === null
+                ? 'Preço a consultar'
+                : oferta
+                ? `<del class="small text-muted">
+                     ${moeda(p.preco)}
+                   </del>
+                   ${moeda(p.promocao)}`
+                : moeda(p.preco)}
+
+            </div>
+
+            <div class="cores mb-3"></div>
+
+            <div class="tamanhos mb-3"></div>
+
+            <p class="small text-muted">
+              Consulte disponibilidade e produção
+              sob encomenda.
+            </p>
+
+            <button class="comprar" type="button">
+
+              <i class="bi bi-whatsapp me-2"></i>
+
+              ${p.preco === null
+                ? 'Consultar produto'
+                : 'Quero esse look'}
+
+            </button>
+
+          </div>
+
+        </article>
+
+      `;
+
+
+      /* ELEMENTOS DO PRODUTO */
+
+      const carrossel =
+        col.querySelector(".carrossel-produto");
+
+      const imagens =
+        carrossel.querySelector(".carousel-inner");
+
+      const cores =
+        col.querySelector(".cores");
+
+      const tamanhos =
+        col.querySelector(".tamanhos");
+
+      const comprar =
+        col.querySelector(".comprar");
+
+      let controle;
+
+
+      /* SETAS DO CARROSSEL */
+
+      carrossel.querySelector(".carousel-control-prev")
+        .addEventListener("click", () => controle.prev());
+
+      carrossel.querySelector(".carousel-control-next")
+        .addEventListener("click", () => controle.next());
+
+
+      /* ===================================
+         CARROSSEL DE FOTOGRAFIAS
+         =================================== */
+
+      function atualizarFoto() {
+
+        if (controle) {
+          controle.dispose();
+        }
+
+        imagens.innerHTML = "";
+
+        const arquivos = cor.fotos || [cor.foto];
+
+        arquivos.forEach((arquivo, index) => {
+
+          const item = document.createElement("div");
+
+          item.className =
+            "carousel-item" +
+            (index === 0 ? " active" : "");
+
+          const img = document.createElement("img");
+
+          img.className = "foto d-block w-100";
+
+          img.alt =
+            p.nome + " - " +
+            cor.nome + " - Foto " +
+            (index + 1);
+
+
+          /* CASO A IMAGEM NÃO EXISTA */
+
+          img.onerror = () => {
+
+            const aviso = document.createElement("div");
+
+            aviso.className = "sem-foto";
+
+            aviso.textContent = "Foto em breve";
+
+            img.replaceWith(aviso);
+
+          };
+
+
+          /* CAMINHO DAS IMAGENS */
+
+          img.src = "assets/img/macacoes/" + arquivo;
+
+          item.append(img);
+
+          imagens.append(item);
+
+        });
+
+
+        /* CONFIGURAÇÃO DO CARROSSEL */
+
+        controle = new bootstrap.Carousel(carrossel, {
+
+          interval: false,
+
+          touch: true,
+
+          wrap: true
+
+        });
+
+
+        /* OCULTAR SETAS QUANDO HOUVER APENAS UMA FOTO */
+
+        carrossel.querySelectorAll(
+          ".carousel-control-prev, .carousel-control-next"
+        ).forEach(botao => {
+
+          botao.hidden = arquivos.length <= 1;
+
+        });
+
+      }
+
+
+      /* ===================================
+         SELEÇÃO DE CORES
+         =================================== */
+
+      const labelCor = document.createElement("p");
+
+      labelCor.className = "fw-bold mb-1";
+
+      cores.append(labelCor);
+
+      const botoesCores = [];
+
+      p.cores.forEach(c => {
+
+        const botao = document.createElement("button");
+
+        botao.type = "button";
+
+        botao.className = "opcao";
+
+        botao.innerHTML = `
+
+          <span class="amostra"
+                style="background:${c.hex}">
+          </span>
+
+          ${c.nome}
+
+        `;
+
+        botao.addEventListener("click", () => {
+
+          cor = c;
+
+          atualizarFoto();
+
+          atualizarCores();
+
+        });
+
+        cores.append(botao);
+
+        botoesCores.push([botao, c]);
+
+      });
+
+
+      function atualizarCores() {
+
+        labelCor.textContent = "Cor: " + cor.nome;
+
+        botoesCores.forEach(([botao, c]) => {
+
+          botao.setAttribute(
+            "aria-pressed",
+            String(c === cor)
+          );
+
+        });
+
+      }
+
+      atualizarCores();
+
+
+      /* ===================================
+         SELEÇÃO DE TAMANHOS
+         =================================== */
+
+      const labelTamanho = document.createElement("p");
+
+      labelTamanho.className = "fw-bold mb-1";
+
+      labelTamanho.textContent = "Selecione o tamanho";
+
+      tamanhos.append(labelTamanho);
+
+      const botoesTamanhos = [];
+
+      p.tamanhos.forEach(t => {
+
+        const botao = document.createElement("button");
+
+        botao.type = "button";
+
+        botao.className = "opcao";
+
+        botao.textContent = t;
+
+        botao.setAttribute("aria-pressed", "false");
+
+        botao.addEventListener("click", () => {
+
+          tamanho = t;
+
+          labelTamanho.textContent = "Tamanho: " + t;
+
+          botoesTamanhos.forEach(b => {
+
+            b.setAttribute(
+              "aria-pressed",
+              String(b === botao)
+            );
+
+          });
+
+          comprar.disabled = false;
+
+        });
+
+        tamanhos.append(botao);
+
+        botoesTamanhos.push(botao);
+
+      });
+
+      comprar.disabled = true;
+
+
+      /* ===================================
+         ENVIO DO PEDIDO PELO WHATSAPP
+         =================================== */
+
+      comprar.addEventListener("click", () => {
+
+        const mensagem =
+
+          "Olá! Vim pelo site da Corpo Ativo " +
+          "e tenho interesse no " + p.nome + ".\n\n" +
+
+          "Cor: " + cor.nome + "\n" +
+
+          "Tamanho: " + tamanho + "\n" +
+
+          "Valor anunciado: " +
+          (p.preco === null
+            ? "A consultar"
+            : moeda(oferta ? p.promocao : p.preco)) +
+
+          "\n\nGostaria de confirmar a disponibilidade.";
+
+        window.open(
+          linkWhatsApp(mensagem),
+          "_blank",
+          "noopener,noreferrer"
+        );
+
+      });
+
+
+      /* EXIBIR PRODUTO */
+
+      catalogo.append(col);
+
+      atualizarFoto();
+
+    });
+
+
+    /* WHATSAPP DO ATACADO */
+
+    document.getElementById("atacado").href =
+
+      linkWhatsApp(
+        "Olá! Vim pelo catálogo de macacões da Corpo Ativo " +
+        "e gostaria de conhecer as condições de atacado."
+      );
+
+
+    /* WHATSAPP FLUTUANTE */
+
+    document.getElementById("whatsapp").href =
+
+      linkWhatsApp(
+        "Olá! Vim pelo site da Corpo Ativo " +
+        "e gostaria de mais informações."
+      );
+
+  </script>
+
+</body>
+
+</html>

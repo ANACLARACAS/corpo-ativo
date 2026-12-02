@@ -1,0 +1,727 @@
+
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css">
+
+  <title>Corpo Ativo | Moda Fitness</title>
+
+  <style>
+
+
+/* TRANSIÇÃO COM ONDAS CORPO ATIVO */
+
+.transicao-onda {
+  width: 100%;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  line-height: 0;
+  margin-top: -1px;
+}
+
+.transicao-onda svg {
+  display: block;
+  width: 100%;
+  height: 150px;
+}
+
+@media (max-width: 576px) {
+  .transicao-onda svg {
+    height: 55px;
+  }
+}
+
+
+    /* CORES DA CORPO ATIVO */
+
+    :root {
+      --bege2: #a77c43;
+      --bordo: #722F37;
+      --verde: #65754B;
+      --bege: #F5EFE6;
+      --marrom: #493329;
+      --branco: #FFFFFF;
+    }
+
+    /* FUNDO E TEXTO DO SITE */
+
+    body {
+      background-color: var(--branco);
+      color: var(--marrom);
+      font-family: Arial, sans-serif;
+      padding-top: 86px;
+    }
+
+    /* MENU SUPERIOR */
+
+   .navbar {
+    background-color: #FFFFFF !important;
+    min-height: 60px;
+}
+
+.navbar .nav-link {
+    color: #691743 !important;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Cor ao passar o mouse */
+.navbar .nav-link:hover {
+    color: #FD7F3C !important;
+}
+
+/* Cor da página selecionada */
+.navbar .nav-link.active {
+    color: #691743 !important;
+}
+
+    /* CAPA PRINCIPAL */
+
+    .capa {
+  background-color: #F9B477;
+  color: #493329;
+
+  
+}
+
+.capa h2 {
+  color: #FF4500;
+}
+
+    /* BOTÕES PRINCIPAIS */
+
+    .btn-corpoativo {
+      background-color: var(--bordo);
+      border: 2px solid var(--bordo);
+      color: var(--branco);
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn-corpoativo:hover {
+      background-color: var(--marrom);
+      border-color: var(--marrom);
+      color: var(--branco);
+    }
+
+    /* BOTÕES COM CONTORNO */
+
+    .btn-outline-corpoativo {
+      color: var(--laranja);
+      border: 2px solid var(--laranja);
+      border-radius: 6px;
+      padding: 10px 20px;
+    }
+
+    .btn-outline-corpoativo:hover {
+      background-color: var(--bordo);
+      color: var(--branco);
+    }
+
+    /* CATEGORIAS */
+
+   
+/* CATEGORIAS */
+
+.categorias {
+    background-color: #FFFFFF;
+}
+
+.categorias h2 {
+    color: #691743;
+}
+
+.categoria-link {
+    display: block;
+    text-decoration: none;
+    color: #691743;
+}
+
+.categoria-link img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.categoria-link h5 {
+    margin-top: 15px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #691743;
+}
+
+.categoria-link:hover img {
+    transform: scale(1.05);
+}
+
+.categoria-link:hover h5 {
+    color: #FD7F3C;
+}
+
+@media (max-width: 767px) {
+    .categoria-link img {
+        height: 180px;
+    }
+}
+
+    .subtitulo {
+      color: var(--verde);
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    /* DESTAQUES */
+
+    .destaques {
+      background-color: var(--bege);
+    }
+
+    /* CARDS DOS PRODUTOS */
+
+    .card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-img-top {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+
+    .card-title {
+      color: var(--marrom);
+      font-weight: bold;
+    }
+
+    /* PROPÓSITO DA MARCA */
+
+    .proposito {
+      background-color: var(--verde);
+      color: var(--branco);
+    }
+
+    /* RODAPÉ */
+
+    footer {
+      background-color: var(--marrom);
+      color: var(--branco);
+    }
+
+    footer a {
+      color: var(--branco);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--laranja);
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- MENU SUPERIOR -->
+
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+
+    <div class="container-md">
+
+      <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Abrir menu">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+
+        <ul class="navbar-nav mx-auto">
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="index.html">
+              Início
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="#categorias">
+              Coleções
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="promocoes.html">
+              Promoções
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="sobre.html">
+              Sobre
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="contatos.html">
+              Contato
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+
+  <!-- CAPA PRINCIPAL -->
+
+  <section class="capa">
+
+    <div class="container">
+
+      <div class="row align-items-center py-5">
+
+        <div class="col-md-6 p-4">
+
+          <h1 class="fs-5">
+            Bem-vinda à Corpo Ativo!
+          </h1>
+
+           <a class="navbar-brand" href="index.html">
+
+        <img src="assets/img/ca.png"
+          alt="Corpo Ativo"
+          width="220"
+          height="160">
+
+      </a>
+
+          <h2 class="fw-bolder display-3">
+            Corpo ativo também descansa.
+          </h2>
+
+          <p class="fs-5 mt-3">
+            Não é sobre ter um corpo perfeito.
+            É sobre cuidar do corpo que te permite viver.
+          </p>
+
+          <a href="#destaques" class="btn btn-corpoativo mt-3">
+            CONHEÇA NOSSA COLEÇÃO
+          </a>
+
+        </div>
+
+        <div class="col-md-6 py-4 text-center">
+
+          <img src="assets/img/capa.png"
+            class="img-fluid"
+            alt="Coleção Corpo Ativo"
+            width="500"
+            height="500">
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+<div class="transicao-onda">
+
+  <svg viewBox="0 0 1440 160"
+       preserveAspectRatio="none"
+       aria-hidden="true">
+
+    <path
+      fill="#F9B477"
+      d="M0 0 H1440 V40
+         C1040 -100 650 260 0 40 Z">
+    </path>
+
+    <path
+      fill="#FD7F3C"
+      d="M0 40
+         C650 260 1040 -100 1440 40
+         C1040 -50 650 300 0 40 Z">
+    </path>
+
+    <path
+      fill="#E3A0A2"
+      d="M0 15
+         C650 230 1040 -120 1440 40
+         C1040 -70 650 270 0 15 Z">
+    </path>
+
+  </svg>
+
+</div>
+
+
+  </section>
+
+
+  <!-- CATEGORIAS -->
+
+  
+<section class="categorias py-5" id="categorias">
+    <div class="container text-center">
+
+        <h2 class="fw-bold">VISTA SUA MELHOR VERSÃO</h2>
+        <p class="subtitulo">Navegue em nossas categorias</p>
+
+        <div class="row g-3 justify-content-center">
+
+            <!-- Conjuntos -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="conjuntos.html" class="categoria-link">
+                    <img src="assets/img/c1.png" alt="Conjuntos">
+                    <h5>Conjuntos</h5>
+                </a>
+            </div>
+
+            <!-- Leggings -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="leggings.html" class="categoria-link">
+                    <img src="assets/img/c2.png" alt="Leggings">
+                    <h5>Leggings</h5>
+                </a>
+            </div>
+
+            <!-- Tops -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="tops.html" class="categoria-link">
+                    <img src="assets/img/c3.png" alt="Tops">
+                    <h5>Tops</h5>
+                </a>
+            </div>
+
+            <!-- Shorts -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="shorts.html" class="categoria-link">
+                    <img src="assets/img/c4.png" alt="Shorts">
+                    <h5>Shorts</h5>
+                </a>
+            </div>
+
+            <!-- Blusas -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="blusas.html" class="categoria-link">
+                    <img src="assets/img/c5.png" alt="Blusas">
+                    <h5>Blusas</h5>
+                </a>
+            </div>
+
+            <!-- Macacões -->
+            <div class="col-6 col-md-4 col-lg-2">
+                <a href="macacoes.html" class="categoria-link">
+                    <img src="assets/img/c6.png" alt="Macacões">
+                    <h5>Macacões</h5>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  <!-- DESTAQUES DA COLEÇÃO -->
+
+  <section class="destaques py-5" id="destaques">
+
+    <div class="container">
+
+      <div class="row">
+
+        <div class="col-md-12 text-center mb-4">
+
+          <h3 class="fs-6 subtitulo">
+            DESTAQUES
+          </h3>
+
+          <h2 class="fw-bolder">
+            Escolha seu próximo look
+          </h2>
+
+          <p>
+            Conforto, movimento e personalidade.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="row g-4">
+
+        <!-- PRODUTO 1 -->
+
+        <div class="col-md-4">
+
+          <div class="card h-100">
+
+            <img src="assets/img/desejo.png"
+              class="card-img-top"
+              alt="Conjunto Desejo">
+
+            <div class="card-body text-center">
+
+              <h5 class="card-title">
+                Macacão Desejo
+              </h5>
+
+              <p class="card-text">
+                Top e legging em tecido trilobal.
+              </p>
+
+              <a href="contatos.html"
+                class="btn btn-outline-corpoativo">
+
+                Quero esse look
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- PRODUTO 2 -->
+
+        <div class="col-md-4">
+
+          <div class="card h-100">
+
+            <img src="assets/img/coffee.png"
+              class="card-img-top"
+              alt="Conjunto Speed">
+
+            <div class="card-body text-center">
+
+              <h5 class="card-title">
+                Conjunto Speed
+              </h5>
+
+              <p class="card-text">
+                Elegância e conforto em cada movimento.
+              </p>
+
+              <a href="contatos.html"
+                class="btn btn-outline-corpoativo">
+
+                Quero esse look
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- PRODUTO 3 -->
+
+        <div class="col-md-4">
+
+          <div class="card h-100">
+
+            <img src="assets/img/blusa.png"
+              class="card-img-top"
+              alt="Blusa Fitness">
+
+            <div class="card-body text-center">
+
+              <h5 class="card-title">
+                Blusa Trança
+              </h5>
+
+              <p class="card-text">
+                Leveza e liberdade para o seu dia.
+              </p>
+
+              <a href="contatos.html"
+                class="btn btn-outline-corpoativo">
+
+                Quero esse look
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROPÓSITO DA CORPO ATIVO -->
+
+  <section class="proposito py-5">
+
+    <div class="container text-center py-4">
+
+      <h2 class="fw-bolder mb-4">
+        Mais que moda fitness.
+        Um estilo de vida.
+      </h2>
+
+      <p class="fs-5">
+        Acreditamos que cuidar do corpo é também
+        respeitar seus limites, sua história e seu ritmo.
+      </p>
+
+      <p class="fs-5">
+        Movimente-se por saúde, por amor e por você.
+      </p>
+
+      <a href="sobre.html" class="btn btn-corpoativo mt-3">
+        Conheça nossa história
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- FABRICAÇÃO PRÓPRIA -->
+
+  <section class="py-5">
+
+    <div class="container">
+
+      <div class="row text-center">
+
+        <div class="col-md-4 p-4">
+
+          <i class="bi bi-heart fs-1"></i>
+
+          <h4 class="mt-3">
+            Fabricação própria
+          </h4>
+
+          <p>
+            Peças desenvolvidas com cuidado e atenção aos detalhes.
+          </p>
+
+        </div>
+
+        <div class="col-md-4 p-4">
+
+          <i class="bi bi-bag-check fs-1"></i>
+
+          <h4 class="mt-3">
+            Atacado e varejo
+          </h4>
+
+          <p>
+            Para quem deseja vestir ou revender Corpo Ativo.
+          </p>
+
+        </div>
+
+        <div class="col-md-4 p-4">
+
+          <i class="bi bi-stars fs-1"></i>
+
+          <h4 class="mt-3">
+            Produção sob encomenda
+          </h4>
+
+          <p>
+            Consulte a disponibilidade dos seus modelos favoritos.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- RODAPÉ -->
+
+  <footer class="py-5">
+
+    <div class="container text-center">
+
+      <h3 class="fw-bolder">
+        CORPO ATIVO
+      </h3>
+
+      <p>
+        Corpo ativo também descansa.
+      </p>
+
+      <div class="my-4">
+
+        <a href="https://www.instagram.com/usecorpoativoo/"
+          class="mx-3"
+          aria-label="Instagram">
+
+          <i class="bi bi-instagram fs-3"></i>
+
+        </a>
+
+        <a href="contatos.html"
+          class="mx-3"
+          aria-label="Contato">
+
+          <i class="bi bi-whatsapp fs-3"></i>
+
+        </a>
+
+      </div>
+
+      <hr>
+
+      <p class="small mb-0">
+        © 2026 Corpo Ativo - Todos os direitos reservados.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- BOOTSTRAP JAVASCRIPT -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

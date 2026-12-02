@@ -1,0 +1,1124 @@
+
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css">
+
+  <title>Contato | Corpo Ativo</title>
+
+  <style>
+
+    /* CORES DA CORPO ATIVO */
+
+    :root {
+      --bege2: #a77c43;
+      --bordo: #722F37;
+      --verde: #65754B;
+      --bege: #F5EFE6;
+      --marrom: #493329;
+      --branco: #FFFFFF;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--branco);
+      color: var(--marrom);
+      font-family: Arial, sans-serif;
+      padding-top: 86px;
+    }
+
+    /* MENU SUPERIOR */
+
+    .navbar {
+      background-color: var(--branco);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar .nav-link {
+      color: var(--marrom) !important;
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link.active {
+      color: var(--bordo) !important;
+    }
+
+    /* CAPA PRINCIPAL */
+
+    .capa-contato {
+     background-color: #F9B477;
+  color: #493329;
+      padding: 80px 0;
+    }
+
+    /* SUBTÍTULOS */
+
+    .subtitulo {
+      color: var(--verde);
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 14px;
+    }
+
+    /* CANAIS DE ATENDIMENTO */
+
+    .card-contato {
+      background-color: var(--branco);
+      border-radius: 15px;
+      padding: 35px 25px;
+      height: 100%;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s;
+    }
+
+    .card-contato:hover {
+      transform: translateY(-5px);
+    }
+
+    .icone-contato {
+      font-size: 45px;
+      color: var(--bordo);
+    }
+
+
+.whatsapp-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background-color: #25D366;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 26px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.whatsapp-icone:hover {
+    background-color: #128C7E;
+    color: #FFFFFF;
+    transform: scale(1.1);
+}
+
+
+    /* FORMULÁRIO */
+
+    .area-formulario {
+      background-color: var(--bege);
+    }
+
+    .formulario {
+      background-color: var(--branco);
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .form-control,
+    .form-select {
+      border: 1px solid #D8CFC5;
+      border-radius: 6px;
+      padding: 12px;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--bordo);
+      box-shadow: 0 0 0 0.2rem rgba(114, 47, 55, 0.15);
+    }
+
+    .form-label {
+      font-weight: bold;
+    }
+
+    /* BOTÕES */
+
+    .btn-corpoativo {
+      background-color: var(--bordo);
+      border: 2px solid var(--bordo);
+      color: var(--branco);
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn-corpoativo:hover {
+      background-color: var(--marrom);
+      border-color: var(--marrom);
+      color: var(--branco);
+    }
+
+    .btn-outline-corpoativo {
+      color: var(--bordo);
+      border: 2px solid var(--bordo);
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn-outline-corpoativo:hover {
+      background-color: var(--bordo);
+      color: var(--branco);
+    }
+
+    /* ÁREA DE ATACADO */
+
+    .atacado {
+      background-color: var(--verde);
+      color: var(--branco);
+      padding: 70px 0;
+    }
+
+    /* PERGUNTAS FREQUENTES */
+
+    .accordion-button {
+      color: var(--marrom);
+      font-weight: bold;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: var(--bege);
+      color: var(--bordo);
+    }
+
+    .accordion-button:focus {
+      box-shadow: none;
+      border-color: var(--bordo);
+    }
+
+    /* WHATSAPP FLUTUANTE */
+
+    .whatsapp-flutuante {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      width: 60px;
+      height: 60px;
+      background-color: #25D366;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      z-index: 1050;
+      transition: transform 0.3s;
+    }
+
+    .whatsapp-flutuante:hover {
+      background-color: #128C7E;
+      color: white;
+      transform: scale(1.08);
+    }
+
+    /* RODAPÉ */
+
+    footer {
+      background-color: var(--marrom);
+      color: var(--branco);
+    }
+
+    footer a,
+    footer button {
+      color: var(--branco);
+      text-decoration: none;
+    }
+
+    footer a:hover,
+    footer button:hover {
+      color: var(--laranja);
+    }
+
+    /* AJUSTES PARA CELULAR */
+
+    @media (max-width: 768px) {
+
+      .capa-contato {
+        padding: 50px 15px;
+      }
+
+      .formulario {
+        padding: 25px;
+      }
+
+      .atacado {
+        padding: 50px 15px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- MENU SUPERIOR -->
+
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+
+    <div class="container-md">
+
+      <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Abrir menu">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+     <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+
+        <ul class="navbar-nav mx-auto">
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="index.html">
+              Início
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder"
+              href="index.html#categorias">
+              Coleções
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="sobre.html">
+              Sobre
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder active"
+              aria-current="page"
+              href="contatos.html">
+              Contato
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+
+  <!-- CAPA PRINCIPAL -->
+
+  <section class="capa-contato">
+
+    <div class="container text-center">
+
+      <p class="fw-bold">
+        ESTAMOS AQUI PARA VOCÊ
+      </p>
+
+      <h1 class="display-3 fw-bolder">
+        Vamos conversar?
+      </h1>
+
+      <p class="fs-5 mt-4">
+        Seja para escolher seu próximo look,
+        esclarecer dúvidas ou começar a revender
+        Corpo Ativo, será um prazer atender você.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- CANAIS DE ATENDIMENTO -->
+
+  <section class="py-5">
+
+    <div class="container py-4">
+
+      <div class="text-center mb-5">
+
+        <p class="subtitulo">
+          FALE CONOSCO
+        </p>
+
+        <h2 class="fw-bolder">
+          Escolha seu canal de atendimento
+        </h2>
+
+      </div>
+
+      <div class="row g-4">
+
+        <!-- WHATSAPP -->
+
+        <div class="col-md-4">
+
+          <div class="card-contato text-center">
+
+            <i class="bi bi-whatsapp icone-contato"></i>
+
+            <h3 class="fw-bold mt-3">
+              WhatsApp
+            </h3>
+
+            <p class="mt-3">
+              Tire suas dúvidas, consulte tamanhos,
+              modelos, valores e faça seu pedido.
+            </p>
+
+            <button type="button"
+              onclick="abrirWhatsApp('Olá! Gostaria de conhecer os produtos da Corpo Ativo.')"
+              class="btn btn-corpoativo mt-3">
+
+              Iniciar conversa
+
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <!-- INSTAGRAM -->
+
+        <div class="col-md-4">
+
+          <div class="card-contato text-center">
+
+            <i class="bi bi-instagram icone-contato"></i>
+
+            <h3 class="fw-bold mt-3">
+              Instagram
+            </h3>
+
+            <p class="mt-3">
+              Acompanhe nossos lançamentos,
+              novidades e conteúdos sobre
+              saúde e movimento.
+            </p>
+
+            <a href="https://www.instagram.com/usecorpoativoo/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-corpoativo mt-3">
+
+              Seguir Corpo Ativo
+
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- ATACADO -->
+
+        <div class="col-md-4">
+
+          <div class="card-contato text-center">
+    
+<a href="https://wa.me/5517991573931?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Corpo%20Ativo%20e%20gostaria%20de%20conhecer%20as%20condi%C3%A7%C3%B5es%20para%20compras%20no%20atacado."
+   target="_blank"
+   rel="noopener noreferrer"
+   class="whatsapp-icone"
+   aria-label="Atendimento no atacado">
+
+    <i class="bi bi-whatsapp"></i>
+
+</a>
+
+
+
+            <h3 class="fw-bold mt-3">
+              Atacado
+            </h3>
+
+            <p class="mt-3">
+              É lojista ou deseja começar a revender?
+              Conheça nossas condições comerciais.
+            </p>
+
+            <button type="button"
+              onclick="abrirWhatsApp('Olá! Gostaria de conhecer as condições de atacado da Corpo Ativo.')"
+              class="btn btn-corpoativo mt-3">
+
+              Quero revender
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FORMULÁRIO DE CONTATO -->
+
+  <section class="area-formulario py-5">
+
+    <div class="container py-4">
+
+      <div class="row align-items-center g-5">
+
+        <div class="col-md-5">
+
+          <p class="subtitulo">
+            ATENDIMENTO PERSONALIZADO
+          </p>
+
+          <h2 class="display-5 fw-bolder mb-4">
+            Como podemos ajudar você?
+          </h2>
+
+          <p class="fs-5">
+            Queremos conhecer suas necessidades
+            e oferecer a melhor experiência
+            com a Corpo Ativo.
+          </p>
+
+          <p>
+            Preencha o formulário ao lado.
+            Sua mensagem será preparada
+            para envio pelo WhatsApp.
+          </p>
+
+          <div class="mt-4">
+
+            <p>
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Atendimento no varejo
+            </p>
+
+            <p>
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Atendimento no atacado
+            </p>
+
+            <p>
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Fabricação própria
+            </p>
+
+            <p>
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Produção sob encomenda
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-md-7">
+
+          <div class="formulario">
+
+            <h3 class="fw-bold mb-4">
+              Envie sua mensagem
+            </h3>
+
+            <form id="formContato">
+
+              <!-- NOME -->
+
+              <div class="mb-3">
+
+                <label for="nome" class="form-label">
+                  Seu nome
+                </label>
+
+                <input type="text"
+                  class="form-control"
+                  id="nome"
+                  placeholder="Digite seu nome"
+                  autocomplete="name"
+                  required>
+
+              </div>
+
+
+              <!-- TELEFONE -->
+
+              <div class="mb-3">
+
+                <label for="telefone" class="form-label">
+                  Seu WhatsApp
+                </label>
+
+                <input type="tel"
+                  class="form-control"
+                  id="telefone"
+                  placeholder="(00) 00000-0000"
+                  autocomplete="tel"
+                  required>
+
+              </div>
+
+
+              <!-- CIDADE -->
+
+              <div class="mb-3">
+
+                <label for="cidade" class="form-label">
+                  Cidade e estado
+                </label>
+
+                <input type="text"
+                  class="form-control"
+                  id="cidade"
+                  placeholder="Ex.: Catanduva - SP"
+                  required>
+
+              </div>
+
+
+              <!-- TIPO DE ATENDIMENTO -->
+
+              <div class="mb-3">
+
+                <label for="assunto" class="form-label">
+                  Qual é o seu interesse?
+                </label>
+
+                <select class="form-select"
+                  id="assunto"
+                  required>
+
+                  <option value="">
+                    Selecione uma opção
+                  </option>
+
+                  <option value="Compra no varejo">
+                    Quero comprar para mim
+                  </option>
+
+                  <option value="Compra no atacado">
+                    Sou lojista ou revendedora
+                  </option>
+
+                  <option value="Produção sob encomenda">
+                    Quero fazer uma encomenda
+                  </option>
+
+                  <option value="Tamanhos e medidas">
+                    Tenho dúvidas sobre tamanhos
+                  </option>
+
+                  <option value="Outros assuntos">
+                    Outros assuntos
+                  </option>
+
+                </select>
+
+              </div>
+
+
+              <!-- MENSAGEM -->
+
+              <div class="mb-4">
+
+                <label for="mensagem" class="form-label">
+                  Sua mensagem
+                </label>
+
+                <textarea class="form-control"
+                  id="mensagem"
+                  rows="5"
+                  placeholder="Conte como podemos ajudar você..."
+                  required></textarea>
+
+              </div>
+
+
+              <!-- BOTÃO DE ENVIO -->
+
+              <button type="submit"
+                class="btn btn-corpoativo w-100">
+
+                <i class="bi bi-whatsapp me-2"></i>
+                ENVIAR PELO WHATSAPP
+
+              </button>
+
+              <p class="small text-muted mt-3 mb-0">
+                Ao continuar, os dados preenchidos serão
+                incluídos na mensagem do WhatsApp.
+                Você poderá revisar a mensagem antes de enviá-la.
+              </p>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ATACADO E REVENDA -->
+
+  <section class="atacado">
+
+    <div class="container text-center">
+
+      <p class="fw-bold">
+        EMPREENDA COM A CORPO ATIVO
+      </p>
+
+      <h2 class="display-5 fw-bolder mb-4">
+        Seu próximo negócio começa aqui.
+      </h2>
+
+      <p class="fs-5">
+        Trabalhamos com fabricação própria
+        e vendas no atacado para lojistas
+        e revendedoras.
+      </p>
+
+      <p class="fs-5">
+        Conheça nossas coleções, condições comerciais
+        e possibilidades de parceria.
+      </p>
+
+      <button type="button"
+        onclick="abrirWhatsApp('Olá! Tenho interesse em revender Corpo Ativo. Gostaria de receber o catálogo de atacado.')"
+        class="btn btn-corpoativo mt-4">
+
+        <i class="bi bi-whatsapp me-2"></i>
+        SOLICITAR CATÁLOGO DE ATACADO
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- PERGUNTAS FREQUENTES -->
+
+  <section class="py-5">
+
+    <div class="container py-4">
+
+      <div class="text-center mb-5">
+
+        <p class="subtitulo">
+          TIRE SUAS DÚVIDAS
+        </p>
+
+        <h2 class="fw-bolder">
+          Perguntas frequentes
+        </h2>
+
+      </div>
+
+      <div class="row justify-content-center">
+
+        <div class="col-md-9">
+
+          <div class="accordion" id="perguntas">
+
+
+            <!-- PERGUNTA 1 -->
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header" id="pergunta1">
+
+                <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resposta1"
+                  aria-expanded="false"
+                  aria-controls="resposta1">
+
+                  A Corpo Ativo possui fabricação própria?
+
+                </button>
+
+              </h3>
+
+              <div id="resposta1"
+                class="accordion-collapse collapse"
+                aria-labelledby="pergunta1"
+                data-bs-parent="#perguntas">
+
+                <div class="accordion-body">
+
+                  Sim. Trabalhamos com fabricação própria,
+                  buscando oferecer peças que valorizam
+                  o conforto, a qualidade e a liberdade
+                  de movimento.
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- PERGUNTA 2 -->
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header" id="pergunta2">
+
+                <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resposta2"
+                  aria-expanded="false"
+                  aria-controls="resposta2">
+
+                  Vocês vendem no atacado e varejo?
+
+                </button>
+
+              </h3>
+
+              <div id="resposta2"
+                class="accordion-collapse collapse"
+                aria-labelledby="pergunta2"
+                data-bs-parent="#perguntas">
+
+                <div class="accordion-body">
+
+                  Sim. Atendemos consumidoras finais,
+                  lojistas e revendedoras.
+                  Entre em contato para conhecer
+                  nossas condições comerciais.
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- PERGUNTA 3 -->
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header" id="pergunta3">
+
+                <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resposta3"
+                  aria-expanded="false"
+                  aria-controls="resposta3">
+
+                  Posso encomendar uma peça esgotada?
+
+                </button>
+
+              </h3>
+
+              <div id="resposta3"
+                class="accordion-collapse collapse"
+                aria-labelledby="pergunta3"
+                data-bs-parent="#perguntas">
+
+                <div class="accordion-body">
+
+                  Sim, mediante disponibilidade de tecido
+                  e capacidade de produção.
+                  Consulte nosso atendimento para verificar
+                  modelos, cores, tamanhos e prazos.
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- PERGUNTA 4 -->
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header" id="pergunta4">
+
+                <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resposta4"
+                  aria-expanded="false"
+                  aria-controls="resposta4">
+
+                  Como saber qual é o meu tamanho?
+
+                </button>
+
+              </h3>
+
+              <div id="resposta4"
+                class="accordion-collapse collapse"
+                aria-labelledby="pergunta4"
+                data-bs-parent="#perguntas">
+
+                <div class="accordion-body">
+
+                  Entre em contato com nossa equipe.
+                  Podemos orientar você de acordo
+                  com suas medidas e o modelo escolhido.
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- PERGUNTA 5 -->
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header" id="pergunta5">
+
+                <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resposta5"
+                  aria-expanded="false"
+                  aria-controls="resposta5">
+
+                  Como faço para receber meu pedido?
+
+                </button>
+
+              </h3>
+
+              <div id="resposta5"
+                class="accordion-collapse collapse"
+                aria-labelledby="pergunta5"
+                data-bs-parent="#perguntas">
+
+                <div class="accordion-body">
+
+                  Consulte nosso atendimento para verificar
+                  as opções de entrega, valores de frete
+                  e prazos disponíveis para sua região.
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- PERGUNTA 6 -->
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header" id="pergunta6">
+
+                <button class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#resposta6"
+                  aria-expanded="false"
+                  aria-controls="resposta6">
+
+                  Quais são as formas de pagamento?
+
+                </button>
+
+              </h3>
+
+              <div id="resposta6"
+                class="accordion-collapse collapse"
+                aria-labelledby="pergunta6"
+                data-bs-parent="#perguntas">
+
+                <div class="accordion-body">
+
+                  Entre em contato para conhecer
+                  as formas de pagamento e as condições
+                  disponíveis para seu pedido.
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- RODAPÉ -->
+
+  <footer class="py-5">
+
+    <div class="container text-center">
+
+      <h3 class="fw-bolder">
+        CORPO ATIVO
+      </h3>
+
+      <p>
+        Corpo ativo também descansa.
+      </p>
+
+      <div class="my-4">
+
+        <a href="https://www.instagram.com/usecorpoativoo"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mx-3"
+          aria-label="Instagram">
+
+          <i class="bi bi-instagram fs-3"></i>
+
+        </a>
+
+<a href="https://wa.me/5517991573931?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Corpo%20Ativo%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+   target="_blank"
+   rel="noopener noreferrer"
+   class="whatsapp-icone"
+   aria-label="Fale pelo WhatsApp">
+
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+      </div>
+
+      <hr>
+
+      <p class="small mb-0">
+        © 2026 Corpo Ativo - Todos os direitos reservados.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+
+  <button type="button"
+    onclick="abrirWhatsApp('Olá! Vim pelo site da Corpo Ativo e gostaria de mais informações.')"
+    class="whatsapp-flutuante"
+    aria-label="Conversar pelo WhatsApp">
+
+    <i class="bi bi-whatsapp"></i>
+
+  </button>
+
+
+  <!-- BOOTSTRAP JAVASCRIPT -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- CONFIGURAÇÃO DO WHATSAPP -->
+
+  <script>
+
+    // COLOQUE SEU NÚMERO DE WHATSAPP AQUI
+
+    const numeroWhatsApp = "5517991573931";
+
+
+    // FUNÇÃO PARA ABRIR O WHATSAPP
+
+    function abrirWhatsApp(mensagem) {
+
+      if (!/^\d{12,13}$/.test(numeroWhatsApp)) {
+
+        alert("O número de atendimento ainda não foi configurado.");
+
+        return;
+
+      }
+
+      const link =
+        "https://wa.me/" +
+        numeroWhatsApp +
+        "?text=" +
+        encodeURIComponent(mensagem);
+
+      window.open(link, "_blank", "noopener,noreferrer");
+
+    }
+
+
+    // ENVIO DO FORMULÁRIO
+
+    document.getElementById("formContato")
+      .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const nome =
+          document.getElementById("nome").value.trim();
+
+        const telefone =
+          document.getElementById("telefone").value.trim();
+
+        const cidade =
+          document.getElementById("cidade").value.trim();
+
+        const assunto =
+          document.getElementById("assunto").value;
+
+        const mensagem =
+          document.getElementById("mensagem").value.trim();
+
+
+        const texto =
+          "Olá, Corpo Ativo!\n\n" +
+          "Vim pelo site e gostaria de atendimento.\n\n" +
+          "*Nome:* " + nome + "\n" +
+          "*WhatsApp:* " + telefone + "\n" +
+          "*Cidade:* " + cidade + "\n" +
+          "*Interesse:* " + assunto + "\n\n" +
+          "*Mensagem:* " + mensagem;
+
+
+        abrirWhatsApp(texto);
+
+      });
+
+  </script>
+
+</body>
+
+</html>
