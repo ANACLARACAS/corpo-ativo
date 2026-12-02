@@ -1,0 +1,722 @@
+
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css">
+
+  <title>Sobre Nós | Corpo Ativo</title>
+
+  <style>
+
+    /* CORES DA CORPO ATIVO */
+
+    :root {
+      --bege2: #a77c43;
+      --bordo: #722F37;
+      --verde: #65754B;
+      --bege: #F5EFE6;
+      --marrom: #493329;
+      --branco: #FFFFFF;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--branco);
+      color: var(--marrom);
+      font-family: Arial, sans-serif;
+      padding-top: 86px;
+    }
+
+    /* MENU SUPERIOR */
+
+    .navbar {
+      background-color: var(--branco);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .navbar .nav-link {
+      color: var(--marrom) !important;
+    }
+
+    .navbar .nav-link:hover,
+    .navbar .nav-link.active {
+      color: var(--bordo) !important;
+    }
+
+    /* CAPA DA PÁGINA */
+
+    .capa-sobre {
+      background-color: #F9B477;
+  color: #493329;
+      padding: 80px 0;
+    }
+
+    /* HISTÓRIA DA MARCA */
+
+    .historia {
+      background-color: var(--branco);
+    }
+
+    .foto-sobre {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 15px;
+      object-fit: cover;
+    }
+
+    .subtitulo {
+      color: var(--verde);
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 14px;
+    }
+
+    /* MISSÃO, VISÃO E VALORES */
+
+    .identidade {
+      background-color: var(--bege);
+    }
+
+    .card-identidade {
+      background-color: var(--branco);
+      border-radius: 15px;
+      padding: 35px 25px;
+      height: 100%;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      transition: transform 0.3s;
+    }
+
+    .card-identidade:hover {
+      transform: translateY(-5px);
+    }
+
+    .icone-identidade {
+      font-size: 45px;
+      color: var(--bordo);
+    }
+
+    /* MANIFESTO DA MARCA */
+
+    .manifesto {
+      background-color: var(--verde);
+      color: var(--branco);
+      padding: 80px 0;
+    }
+
+    /* DIFERENCIAIS */
+
+    .diferenciais {
+      background-color: var(--branco);
+    }
+
+    .icone-diferencial {
+      font-size: 40px;
+      color: var(--bordo);
+    }
+
+    /* ATACADO E VAREJO */
+
+    .atacado {
+      background-color: var(--bege);
+    }
+
+    /* BOTÕES */
+
+    .btn-corpoativo {
+      background-color: var(--bordo);
+      border: 2px solid var(--bordo);
+      color: var(--branco);
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn-corpoativo:hover {
+      background-color: var(--marrom);
+      border-color: var(--marrom);
+      color: var(--branco);
+    }
+
+    .btn-outline-corpoativo {
+      color: var(--bordo);
+      border: 2px solid var(--bordo);
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn-outline-corpoativo:hover {
+      background-color: var(--bordo);
+      color: var(--branco);
+    }
+
+    /* RODAPÉ */
+
+    footer {
+      background-color: var(--marrom);
+      color: var(--branco);
+    }
+
+    footer a {
+      color: var(--branco);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--laranja);
+    }
+
+    /* AJUSTES PARA CELULAR */
+
+    @media (max-width: 768px) {
+
+      .capa-sobre {
+        padding: 50px 15px;
+      }
+
+      .manifesto {
+        padding: 50px 15px;
+      }
+
+      .foto-sobre {
+        margin-bottom: 25px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- MENU SUPERIOR -->
+
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+
+    <div class="container-md">
+
+      <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Abrir menu">
+
+        <span class="navbar-toggler-icon"></span>
+
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+
+        <ul class="navbar-nav mx-auto">
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="index.html">
+              Início
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="index.html#categorias">
+              Coleções
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder active"
+              aria-current="page"
+              href="sobre.html">
+              Sobre
+            </a>
+          </li>
+
+          <li class="nav-item px-2">
+            <a class="nav-link fw-bolder" href="contatos.html">
+              Contato
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+
+  <!-- CAPA DA PÁGINA SOBRE -->
+
+  <section class="capa-sobre">
+
+    <div class="container text-center">
+
+      <p class="fw-bold mb-3">
+        CONHEÇA NOSSA ESSÊNCIA
+      </p>
+
+      <h1 class="display-3 fw-bolder">
+        Muito além da moda fitness.
+      </h1>
+
+      <p class="fs-5 mt-4">
+        Movimento, saúde, autoestima e liberdade
+        para viver o seu próprio ritmo.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- HISTÓRIA DA MARCA -->
+
+  <section class="historia py-5">
+
+    <div class="container py-4">
+
+      <div class="row align-items-center">
+
+        <div class="col-md-6 text-center">
+
+          <img src="assets/img/sobre.png"
+            class="img-fluid foto-sobre"
+            alt="Conheça a Corpo Ativo">
+
+        </div>
+
+        <div class="col-md-6 p-4">
+
+          <p class="subtitulo">
+            QUEM SOMOS
+          </p>
+
+          <h2 class="display-5 fw-bolder mb-4">
+            Nascemos para incentivar o movimento.
+          </h2>
+
+          <p class="fs-5">
+            A Corpo Ativo nasceu com o propósito de transformar
+            a maneira como nos relacionamos com o nosso corpo.
+          </p>
+
+          <p>
+            Acreditamos que a atividade física não precisa ser
+            uma cobrança estética, mas uma escolha de cuidado,
+            saúde e qualidade de vida.
+          </p>
+
+          <p>
+            Desenvolvemos peças de moda fitness que valorizam
+            o conforto, a liberdade de movimento e a confiança
+            de cada mulher.
+          </p>
+
+          <p>
+            Com fabricação própria, buscamos unir qualidade,
+            personalidade e funcionalidade em nossas coleções,
+            respeitando a individualidade de quem veste
+            Corpo Ativo.
+          </p>
+
+          <a href="index.html#destaques"
+            class="btn btn-corpoativo mt-3">
+
+            CONHEÇA NOSSAS PEÇAS
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MISSÃO, VISÃO E VALORES -->
+
+  <section class="identidade py-5">
+
+    <div class="container py-4">
+
+      <div class="text-center mb-5">
+
+        <p class="subtitulo">
+          O QUE NOS MOVE
+        </p>
+
+        <h2 class="fw-bolder">
+          Nossa essência
+        </h2>
+
+      </div>
+
+      <div class="row g-4">
+
+        <!-- MISSÃO -->
+
+        <div class="col-md-4">
+
+          <div class="card-identidade text-center">
+
+            <i class="bi bi-heart icone-identidade"></i>
+
+            <h3 class="fw-bold mt-3">
+              Nossa missão
+            </h3>
+
+            <p class="mt-3">
+              Incentivar mulheres a cuidarem do corpo e da mente,
+              oferecendo roupas fitness que proporcionem conforto,
+              confiança e liberdade de movimento.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- VISÃO -->
+
+        <div class="col-md-4">
+
+          <div class="card-identidade text-center">
+
+            <i class="bi bi-eye icone-identidade"></i>
+
+            <h3 class="fw-bold mt-3">
+              Nossa visão
+            </h3>
+
+            <p class="mt-3">
+              Ser uma marca reconhecida por unir moda fitness,
+              qualidade e consciência, contribuindo para uma
+              relação mais saudável com o corpo.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- VALORES -->
+
+        <div class="col-md-4">
+
+          <div class="card-identidade text-center">
+
+            <i class="bi bi-gem icone-identidade"></i>
+
+            <h3 class="fw-bold mt-3">
+              Nossos valores
+            </h3>
+
+            <p class="mt-3">
+              Autenticidade, qualidade, respeito à individualidade,
+              equilíbrio, responsabilidade e compromisso
+              com nossas clientes.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MANIFESTO DA MARCA -->
+
+  <section class="manifesto">
+
+    <div class="container text-center">
+
+      <div class="row justify-content-center">
+
+        <div class="col-md-9">
+
+          <p class="fw-bold mb-3">
+            NOSSO MANIFESTO
+          </p>
+
+          <h2 class="display-4 fw-bolder mb-4">
+            Corpo ativo também descansa.
+          </h2>
+
+          <p class="fs-5">
+            Não acreditamos na busca por um corpo perfeito.
+            Acreditamos na construção de uma vida mais saudável.
+          </p>
+
+          <p class="fs-5">
+            Acreditamos na força do movimento,
+            na importância da alimentação,
+            no cuidado com a mente
+            e na necessidade do descanso.
+          </p>
+
+          <p class="fs-5">
+            Porque cuidar de si não é apenas saber quando
+            continuar. É também reconhecer quando descansar.
+          </p>
+
+          <h3 class="fw-bold mt-5">
+            Movimente-se por você.
+            Cuide-se por você.
+            Vista-se por você.
+          </h3>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- NOSSOS DIFERENCIAIS -->
+
+  <section class="diferenciais py-5">
+
+    <div class="container py-4">
+
+      <div class="text-center mb-5">
+
+        <p class="subtitulo">
+          POR QUE ESCOLHER A CORPO ATIVO?
+        </p>
+
+        <h2 class="fw-bolder">
+          Qualidade em cada detalhe
+        </h2>
+
+      </div>
+
+      <div class="row g-4 text-center">
+
+        <div class="col-6 col-md-3">
+
+          <i class="bi bi-scissors icone-diferencial"></i>
+
+          <h4 class="mt-3 fw-bold">
+            Fabricação própria
+          </h4>
+
+          <p>
+            Cuidado e atenção em cada etapa da produção.
+          </p>
+
+        </div>
+
+        <div class="col-6 col-md-3">
+
+          <i class="bi bi-stars icone-diferencial"></i>
+
+          <h4 class="mt-3 fw-bold">
+            Qualidade
+          </h4>
+
+          <p>
+            Tecidos selecionados para proporcionar
+            conforto e liberdade.
+          </p>
+
+        </div>
+
+        <div class="col-6 col-md-3">
+
+          <i class="bi bi-bag-heart icone-diferencial"></i>
+
+          <h4 class="mt-3 fw-bold">
+            Sob encomenda
+          </h4>
+
+          <p>
+            Consulte a possibilidade de produção
+            dos seus modelos favoritos.
+          </p>
+
+        </div>
+
+        <div class="col-6 col-md-3">
+
+          <i class="bi bi-chat-heart icone-diferencial"></i>
+
+          <h4 class="mt-3 fw-bold">
+            Atendimento
+          </h4>
+
+          <p>
+            Uma experiência de compra próxima
+            e personalizada.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ATACADO E VAREJO -->
+
+  <section class="atacado py-5">
+
+    <div class="container py-4">
+
+      <div class="row align-items-center">
+
+        <div class="col-md-6 p-4">
+
+          <p class="subtitulo">
+            CRESÇA COM A CORPO ATIVO
+          </p>
+
+          <h2 class="display-5 fw-bolder mb-4">
+            Seja nossa parceira.
+          </h2>
+
+          <p class="fs-5">
+            Além de vestir mulheres que buscam conforto
+            e qualidade, queremos fazer parte da história
+            de quem deseja empreender.
+          </p>
+
+          <p>
+            Trabalhamos com vendas no atacado e varejo,
+            oferecendo oportunidades para lojistas
+            e revendedoras que desejam comercializar
+            nossas coleções.
+          </p>
+
+          <a href="contatos.html"
+            class="btn btn-corpoativo mt-3">
+
+            QUERO REVENDER
+
+          </a>
+
+        </div>
+
+        <div class="col-md-6 text-center p-4">
+
+          <img src="assets/img/atacado.png"
+            class="img-fluid foto-sobre"
+            alt="Atacado e varejo Corpo Ativo">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CHAMADA FINAL -->
+
+  <section class="py-5">
+
+    <div class="container text-center py-4">
+
+      <h2 class="display-5 fw-bolder mb-3">
+        Seu movimento. Suas escolhas. Seu ritmo.
+      </h2>
+
+      <p class="fs-5">
+        Encontre peças que acompanham você
+        dentro e fora da academia.
+      </p>
+
+      <a href="index.html#destaques"
+        class="btn btn-corpoativo m-2">
+
+        VER COLEÇÃO
+
+      </a>
+
+      <a href="contatos.html"
+        class="btn btn-outline-corpoativo m-2">
+
+        <i class="bi bi-whatsapp me-2"></i>
+        FALE CONOSCO
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- RODAPÉ -->
+
+  <footer class="py-5">
+
+    <div class="container text-center">
+
+      <h3 class="fw-bolder">
+        CORPO ATIVO
+      </h3>
+
+      <p>
+        Corpo ativo também descansa.
+      </p>
+
+      <div class="my-4">
+
+        <a href="https://www.instagram.com/usecorpoativoo/"
+          class="mx-3"
+          aria-label="Instagram">
+
+          <i class="bi bi-instagram fs-3"></i>
+
+        </a>
+
+        <a href="contatos.html"
+          class="mx-3"
+          aria-label="Contato">
+
+          <i class="bi bi-whatsapp fs-3"></i>
+
+        </a>
+
+      </div>
+
+      <hr>
+
+      <p class="small mb-0">
+        © 2026 Corpo Ativo - Todos os direitos reservados.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- BOOTSTRAP JAVASCRIPT -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
